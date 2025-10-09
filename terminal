@@ -11,11 +11,14 @@ source devel/setup.bash
 cd ~/catkin_ws/src
 catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
 
+--inside beginner_tutorials--
 ---Write the Publisher (Python)---
 gedit talker.py or code talker.py >>> paste the code
+chmod +x talker.py
 
 ---Write the Subscriber (Python)---
 gedit listener.py or code listener.py >>> paste the code
+chmod +x listener.py
 
 ---Build the Package---
 cd ~/catkin_ws
